@@ -1,0 +1,36 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date and Time Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #datetime {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Show Today’s Date and Time</h1>
+  <button onclick="showDateTime()">Click Me</button>
+  <div id="datetime"></div>
+
+  <script>
+    function showDateTime() {
+      const now = new Date();
+      document.getElementById("datetime").innerHTML = now.toString();
+    }
+  </script>
+</body>
+</html>
